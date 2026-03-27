@@ -1,0 +1,4 @@
+Le RAG signifie Retrieval Augmented Generation.
+Il permet à un modèle de répondre à partir d'une base documentaire.
+Dans un RAG agentique, l'agent décide s'il doit récupérer du contexte ou non.
+LangChain permet de transformer un retriever en tool pour l'utiliser dans un agent.
